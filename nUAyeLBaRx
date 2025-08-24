@@ -1,0 +1,17 @@
+import random
+
+def generate_random_numbers():
+    random_numbers = [random.randint(1, 100) for _ in range(10)]
+    return random_numbers
+
+def calculate_average(numbers):
+    total = sum(numbers)
+    average = total / len(numbers)
+    return average
+
+if __name__ == "__main__":
+    numbers = generate_random_numbers()
+    average = calculate_average(numbers)
+
+    print("Random numbers:", numbers)
+    print("Average:", average)
